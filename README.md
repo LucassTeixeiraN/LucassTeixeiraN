@@ -1,5 +1,7 @@
 # 💫 About Me:
-Formando em Análise e Desenvolvimento de Sistemas<br>Desenvolvedor de Software<br>Concurseiro
+* Formando em Análise e Desenvolvimento de Sistemas
+* Desenvolvedor de Software
+* Concurseiro
 
 
 # 💻 Tech Stack:

@@ -1,5 +1,4 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Lucas+Teixeira+%F0%9F%91%8B;Formando+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas+Concurseiro&style=hero)](https://gitshine.com/widgets)
-
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Lucas+Teixeira+%F0%9F%91%8B;Desenvolvedor+de+software&style=hero)](https://gitshine.com/widgets)
 
 ## Tech I use
 

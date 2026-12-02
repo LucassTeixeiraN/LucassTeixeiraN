@@ -6,6 +6,4 @@
 
 ## My GitHub
 
-[![LucassTeixeiraN's GitHub stats](https://gitshine.com/card/LucassTeixeiraN?layout=city)](https://gitshine.com/stats/LucassTeixeiraN)
-
-[![LucassTeixeiraN's GitHub badges](https://gitshine.com/badges/LucassTeixeiraN)](https://gitshine.com/stats/LucassTeixeiraN#badges)
+[![LucassTeixeiraN's GitHub stats](https://gitshine.com/card/LucassTeixeiraN?layout=snake)](https://gitshine.com/stats/LucassTeixeiraN)
